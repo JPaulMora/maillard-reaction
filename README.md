@@ -12,7 +12,7 @@ Script simple para calcular el color promedio (RGB y HEX) de imágenes de gallet
 
 ## Requisitos
 
-- Python 2.7 (el script usa sintaxis de `print` de Python 2)
+- Python 3.9+
 - Dependencias en `requirements.txt`
 
 ## Instalación
@@ -34,4 +34,4 @@ Cada imagen se procesa con una pausa de 0,5 s entre archivos. La salida incluye 
 ## Notas
 
 - OpenCV lee imágenes en orden BGR; el HEX mostrado sigue ese orden de canales.
-- Para Python 3, cambia la línea del `print` por `print(...)` con paréntesis.
+- El script se modernizó de Python 2 a Python 3; el commit inicial conserva la versión original.
