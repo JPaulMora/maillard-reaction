@@ -1,37 +1,37 @@
-# Análisis de color de galletas
+# Cookie color analysis
 
-Proyecto original de **~2019**, desarrollado para el curso de **Ecuaciones Diferenciales**.
+Original project from **~2019**, built for the **Ecuaciones Diferenciales** (Differential Equations) course.
 
-Script simple para calcular el color promedio (RGB y HEX) de imágenes de galletas numeradas del 1 al 20.
+A small script that computes the average color (RGB and HEX) of numbered cookie images from `1.png` through `20.png`.
 
-## Contenido
+## Contents
 
-- `analyzeColor.py` — lee `1.png` … `20.png`, imprime color promedio y magnitud del vector RGB
-- `*.png` — imágenes de muestra y gráficas del análisis
-- `Fotos Galletas Unedited/` — fotos originales sin editar
+- `analyzeColor.py` — reads `1.png` … `20.png`, prints average color and RGB vector magnitude
+- `*.png` — sample images and analysis charts
+- `Fotos Galletas Unedited/` — unedited source photos
 
-## Requisitos
+## Requirements
 
 - Python 3.9+
-- Dependencias en `requirements.txt`
+- Dependencies listed in `requirements.txt`
 
-## Instalación
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Uso
+## Usage
 
-Coloca las imágenes `1.png` … `20.png` en la raíz del proyecto y ejecuta:
+Place images `1.png` … `20.png` in the project root, then run:
 
 ```bash
 python analyzeColor.py
 ```
 
-Cada imagen se procesa con una pausa de 0,5 s entre archivos. La salida incluye el color HEX promedio y la magnitud del vector RGB.
+Each image is processed with a 0.5 s pause between files. Output includes the average HEX color and the RGB vector magnitude.
 
-## Notas
+## Notes
 
-- OpenCV lee imágenes en orden BGR; el HEX mostrado sigue ese orden de canales.
-- El script se modernizó de Python 2 a Python 3; el commit inicial conserva la versión original.
+- OpenCV loads images in BGR order; the HEX values shown follow that channel order.
+- The script was upgraded from Python 2 to Python 3; the initial commit preserves the original version.
